@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "templates": [
+    {
+      "id": "works-first-try",
+      "title": "Works First Try",
+      "subtitle": "Suspicious success",
+      "tag": "Tech",
+      "asset": "assets/templates/cyber_cat.jpg",
+      "top": "When the code works",
+      "bottom": "on the first try",
+      "layout": "impact"
+    },
+    {
+      "id": "nobody-me-3am",
+      "title": "Nobody: / Me at 3AM",
+      "subtitle": "Late-night energy",
+      "tag": "Relatable",
+      "asset": "assets/templates/coffee_raccoon.jpg",
+      "top": "Nobody:",
+      "bottom": "Me at 3AM: one more coffee",
+      "layout": "subtitle"
+    },
+    {
+      "id": "pov-one-more-episode",
+      "title": "POV: One More Episode",
+      "subtitle": "Caption-bar post",
+      "tag": "POV",
+      "asset": "assets/templates/astro_shiba.jpg",
+      "top": "POV: you said \"just one more episode\" 4 hours ago",
+      "layout": "caption"
+    },
+    {
+      "id": "weekend-plans",
+      "title": "My Weekend Plans",
+      "subtitle": "Big plans, zero moves",
+      "tag": "Relatable",
+      "asset": "assets/templates/retro_wave_car.jpg",
+      "top": "My weekend plans",
+      "bottom": "My weekend reality: the couch",
+      "layout": "impact"
+    },
+    {
+      "id": "group-chat-silent",
+      "title": "Group Chat Goes Silent",
+      "subtitle": "After you send the joke",
+      "tag": "Friends",
+      "asset": "assets/templates/astro_shiba.jpg",
+      "top": "Me after sending a joke to the group chat and nobody replies",
+      "layout": "caption"
+    },
+    {
+      "id": "monday-loading",
+      "title": "Monday Loading...",
+      "subtitle": "Start-of-week mood",
+      "tag": "Work",
+      "asset": "assets/templates/coffee_raccoon.jpg",
+      "top": "Monday",
+      "bottom": "Loading... 3%",
+      "layout": "impact"
+    }
+  ]
+}
