@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SubQueue Privacy Policy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← All apps</a>
+  <h1>SubQueue Privacy Policy</h1>
+  <p class="date">Last updated: December 8, 2026 · <a href="subqueue-terms.html">Terms of Use</a></p>
+
+  <div class="summary">
+    <p><strong>SubQueue keeps your subscriptions, queue and clips on the SubQueue server so they work across your
+    devices.</strong> It has no ads and no tracking, and never sells your data. Accounts you connect (such as YouTube or
+    Spotify) are read-only, and their sign-in tokens are encrypted on the server. You can delete everything from inside the app.</p>
+  </div>
+
+  <h2>Data stored on your device</h2>
+  <p>On your device SubQueue keeps: that you have accepted these terms, a copy of your last synced library so the app
+  opens offline, and any episodes you choose to download. Signing out removes the library copy and downloads from
+  that device. Media you play streams from the original service (for example YouTube's own player or the podcast's
+  audio file).</p>
+
+  <h2>What the SubQueue server stores</h2>
+  <p>To build your feed and keep it in sync, the SubQueue server stores:</p>
+  <ul>
+    <li>the sources you follow (feed, channel, podcast and newsletter links and their titles and artwork);</li>
+    <li>the episodes, videos and articles found in those sources, your queue, playback position and what you've marked as read;</li>
+    <li>clips you save, with any notes and tags you add;</li>
+    <li>your topic and guest "radar" keywords and your queue, digest and sync settings;</li>
+    <li>newsletters you forward to your private SubQueue address, if you use that feature;</li>
+    <li>how long you listen or watch each day and how much silence was skipped, kept for about 35 days to show your weekly stats.</li>
+  </ul>
+  <p>Private feed links that contain a password or token (such as a Patreon private RSS link) are encrypted on the
+  server and only shown back to you in masked form.</p>
+
+  <h2>Signing in</h2>
+  <p>You sign in with Apple, with Google, or as a guest. Sign-in is handled by Google Firebase Authentication, which
+  gives SubQueue an account ID and, for Apple or Google, your name and email (or Apple's private relay address). Guest
+  accounts have no name or email. Your SubQueue data is stored in Google Cloud Firestore under your account ID and is
+  visible only to you.</p>
+
+  <h2>Connected accounts</h2>
+  <p>You can also connect Google (YouTube), Spotify and Twitch. SubQueue asks only for read-only permissions:</p>
+  <ul>
+    <li><strong>YouTube</strong> (<code>youtube.readonly</code>): to read the channels you subscribe to once, so they can be added as sources.</li>
+    <li><strong>Spotify</strong>: to read the shows you follow, so SubQueue can find their public podcast feeds.</li>
+    <li><strong>Twitch</strong>: to read the channels you follow and whether they are live.</li>
+  </ul>
+  <p>Sign-in passwords are entered on each provider's own page; SubQueue never sees them. The access tokens the
+  providers give back are kept only on the server, encrypted, and are never sent to the app. You can disconnect any
+  account in Sources &amp; Settings, which deletes its token from SubQueue. You can also remove SubQueue's access in that
+  provider's own account settings. Your connected data is visible only to you.</p>
+  <p>Use of YouTube data follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. YouTube videos play in YouTube's official
+  embedded player, with its own branding and ads.</p>
+
+  <h2>Sending clips to Readwise or Notion</h2>
+  <p>If you connect Readwise or Notion, the access token you paste is stored encrypted on the server. When you tap
+  Send, the clips you chose (quote, note, tags, timestamps, title, creator and link) are sent to that service under its
+  own privacy policy. Disconnect at any time from the Clips tab, which deletes the token from SubQueue.</p>
+
+  <h2>Notifications</h2>
+  <p>If you turn on radar alerts and allow notifications, your device's push token is stored with your account and used
+  only to tell you when a new episode matches one of your radar keywords. Alerts are delivered through Firebase Cloud
+  Messaging. You can turn them off in your browser or phone settings.</p>
+
+  <h2>Looking up feeds</h2>
+  <p>When you add a source or search for a podcast, the SubQueue server fetches that feed and may look up the show on the
+  <a href="https://podcastindex.org/">Podcast Index</a> or Apple's podcast search. Only the show name or link you entered is sent, never your identity.</p>
+
+  <h2>AI features</h2>
+  <p>"Before-You-Commit" briefs and the Morning Digest are written by Google's Gemini AI service. To create them, the
+  SubQueue server sends Gemini the title, creator, description and (for newsletters and articles) up to about 3,000
+  characters of the text of the items involved. For the spoken Morning Digest, the script is also sent to Gemini's
+  text-to-speech service. Your name, email and connected-account details are not sent.</p>
+  <p>Google processes this under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a> for paid services,
+  under which Google does not use it to improve its products, and <a href="https://policies.google.com/privacy">Google's
+  Privacy Policy</a>. The briefs and digests that come back are saved with your feed so you don't have to wait for them again,
+  and are deleted with your account. Like most web services, the server's hosting provider may keep short-lived technical
+  logs (such as IP addresses and request times) for security and reliability.</p>
+
+  <h2>Subscriptions</h2>
+  <p>SubQueue Pro is an optional subscription. On the web it is sold through RevenueCat Web Billing (payments processed
+  by Stripe); in the mobile apps it is sold through Google Play or the Apple App Store. SubQueue never sees your card or
+  bank details. Purchases are managed with <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>, which receives
+  your SubQueue account ID and the purchase records (such as the product, purchase date, renewal status and country) so
+  SubQueue can check whether Pro is active.</p>
+
+  <h2>Links to other services</h2>
+  <p>Some items, such as Spotify-exclusive shows, Amazon Music, TikTok or Instagram links, open in that service's own app or
+  website. What happens there is covered by that service's privacy policy.</p>
+
+  <h2>Sharing and selling</h2>
+  <p>SubQueue does not sell your data or share it with advertisers or data brokers. Data is shared only with the services
+  described above (Google Firebase and Gemini, Podcast Index, Apple podcast search, RevenueCat, and Readwise or Notion if
+  you connect them), and only to make the feature you used work.</p>
+
+  <h2>Deleting your data</h2>
+  <p>You can remove any source, queue item or clip at any time. To delete everything, use <strong>Delete Account &amp; Revoke All Tokens</strong> in
+  Sources &amp; Settings: this permanently deletes your sources, feed, queue, clips, settings, listening stats, push
+  tokens, all stored connection tokens and your sign-in account.
+  You can also email us to ask for your account to be deleted, and we will do it within 30 days. App store purchase records
+  are kept by Google or Apple under their own policies.</p>
+
+  <h2>Children</h2>
+  <p>SubQueue is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Blueprint Dynamics LLC — <a href="mailto:contact@blueprintdynamics.net">contact@blueprintdynamics.net</a></p>
+</main>
+</body>
+</html>
