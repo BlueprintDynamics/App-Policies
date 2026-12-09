@@ -10,7 +10,7 @@
 <main>
   <a class="back" href="index.html">← All apps</a>
   <h1>SubQueue Privacy Policy</h1>
-  <p class="date">Last updated: December 8, 2026 · <a href="subqueue-terms.html">Terms of Use</a></p>
+  <p class="date">Last updated: December 9, 2026 · <a href="subqueue-terms.html">Terms of Use</a></p>
 
   <div class="summary">
     <p><strong>SubQueue keeps your subscriptions, queue and clips on the SubQueue server so they work across your
@@ -53,12 +53,14 @@
   <h2>Connected accounts</h2>
   <p>You can also connect Google (YouTube), Spotify and Twitch. SubQueue asks only for read-only permissions:</p>
   <ul>
-    <li><strong>YouTube</strong> (<code>youtube.readonly</code>): to read the channels you subscribe to once, so they can be added as sources.</li>
+    <li><strong>YouTube</strong> (<code>youtube.readonly</code>): to read the channels you subscribe to, so they can be added as sources.</li>
     <li><strong>Spotify</strong>: to read the shows you follow, so SubQueue can find their public podcast feeds.</li>
     <li><strong>Twitch</strong>: to read the channels you follow and whether they are live.</li>
   </ul>
-  <p>Sign-in passwords are entered on each provider's own page; SubQueue never sees them. The access tokens the
-  providers give back are kept only on the server, encrypted, and are never sent to the app. You can disconnect any
+  <p>Sign-in passwords are entered on each provider's own page; SubQueue never sees them. The access and refresh tokens
+  the providers give back are kept only on the server, encrypted, and are never sent to the app. SubQueue uses them
+  about once a day (and when you tap Sync now) to check what you follow, adding new follows and removing sources you've
+  unfollowed there. Sources you added yourself are never removed this way. You can disconnect any
   account in Sources &amp; Settings, which deletes its token from SubQueue. You can also remove SubQueue's access in that
   provider's own account settings. Your connected data is visible only to you.</p>
   <p>Use of YouTube data follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
