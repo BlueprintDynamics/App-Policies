@@ -45,10 +45,13 @@
   server and only shown back to you in masked form.</p>
 
   <h2>Signing in</h2>
-  <p>You sign in with Apple, with Google, or as a guest. Sign-in is handled by Google Firebase Authentication, which
-  gives SubQueue an account ID and, for Apple or Google, your name and email (or Apple's private relay address). Guest
-  accounts have no name or email. Your SubQueue data is stored in Google Cloud Firestore under your account ID and is
-  visible only to you.</p>
+  <p>You sign in with an email and password, with Apple, with Google, or as a guest. Sign-in is handled by Google
+  Firebase Authentication, which gives SubQueue an account ID and your email (and, for Apple or Google, your name; Apple
+  may give a private relay address instead). Passwords are kept by Firebase in hashed form; SubQueue never sees them.
+  Guest accounts have no name or email until you choose to add one. In the Android app, Google sign-in opens in your
+  phone's browser and passes through the SubQueue server, which hands the result back to the app in encrypted form and
+  doesn't store it. Your SubQueue data is stored in Google Cloud Firestore under your account ID and is visible only
+  to you.</p>
 
   <h2>Connected accounts</h2>
   <p>You can also connect Google (YouTube), Spotify and Twitch. SubQueue asks only for read-only permissions:</p>
