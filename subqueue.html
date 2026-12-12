@@ -10,7 +10,7 @@
 <main>
   <a class="back" href="index.html">← All apps</a>
   <h1>SubQueue Privacy Policy</h1>
-  <p class="date">Last updated: December 9, 2026 · <a href="subqueue-terms.html">Terms of Use</a></p>
+  <p class="date">Last updated: December 11, 2026 · <a href="subqueue-terms.html">Terms of Use</a></p>
 
   <div class="summary">
     <p><strong>SubQueue keeps your subscriptions, queue and clips on the SubQueue server so they work across your
@@ -27,7 +27,7 @@
   <h2>Offline Android version</h2>
   <p>If you use a version of the Android app that isn't connected to a SubQueue account, your sources, queue, clips and
   listening stats are stored only on your phone and never sent to SubQueue. Adding podcasts looks them up with Apple's
-  podcast search, and feeds and media load directly from their publishers. Sign-in, AI features, purchases, radar
+  podcast search, and feeds and media load directly from their publishers. Sign-in, purchases, radar and new-episode
   alerts and Readwise/Notion exports aren't available in that version. Uninstalling the app or using Delete Account
   removes everything.</p>
 
@@ -36,9 +36,11 @@
   <ul>
     <li>the sources you follow (feed, channel, podcast and newsletter links and their titles and artwork);</li>
     <li>the episodes, videos and articles found in those sources, your queue, playback position and what you've marked as read;</li>
-    <li>clips you save, with any notes and tags you add;</li>
+    <li>clips and bookmarks you save, with any notes and tags you add;</li>
     <li>your topic and guest "radar" keywords and your queue, digest and sync settings;</li>
-    <li>how long you listen or watch each day and how much silence was skipped, kept for about 35 days to show your weekly stats.</li>
+    <li>how long you listen or watch each day and how much silence was skipped, kept for about 35 days to show your weekly
+    stats, plus a total for each month, kept for 12 months for your listening recap;</li>
+    <li>your Morning Digest: a list of your newest episodes put together from the shows' own titles and descriptions.</li>
   </ul>
   <p>Private feed links that contain a password or token (such as a Patreon private RSS link) are encrypted on the
   server and only shown back to you in masked form.</p>
@@ -76,27 +78,27 @@
 
   <h2>Notifications</h2>
   <p>If you turn on radar alerts and allow notifications, your device's push token is stored with your account and used
-  only to tell you when a new episode matches one of your radar keywords, or when a connected account (such as Spotify)
-  needs to be reconnected. Alerts are delivered through Firebase Cloud Messaging. You can turn them off in your browser
+  only to tell you when a show you turned alerts on for has a new episode, when a new episode matches one of your radar
+  keywords, or when a connected account (such as Spotify) needs to be reconnected. Alerts are delivered through Firebase Cloud Messaging. You can turn them off in your browser
   or phone settings.</p>
 
   <h2>Looking up feeds</h2>
   <p>When you add a source or search for a podcast, the SubQueue server fetches that feed and may look up the show on the
   <a href="https://podcastindex.org/">Podcast Index</a> or Apple's podcast search. Only the show name or link you entered is sent, never your identity.</p>
 
-  <h2>AI features</h2>
-  <p>"Before-You-Commit" briefs and the Morning Digest are written by Google's Gemini AI service. To create them, the
-  SubQueue server sends Gemini the title, creator, description and (for newsletters and articles) up to about 3,000
-  characters of the text of the items involved. For the spoken Morning Digest, the script is also sent to Gemini's
-  text-to-speech service. Your name, email and connected-account details are not sent.</p>
-  <p>Google processes this under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a> for paid services,
-  under which Google does not use it to improve its products, and <a href="https://policies.google.com/privacy">Google's
-  Privacy Policy</a>. The briefs and digests that come back are saved with your feed so you don't have to wait for them again,
-  and are deleted with your account. Like most web services, the server's hosting provider may keep short-lived technical
-  logs (such as IP addresses and request times) for security and reliability.</p>
-  <p>If you use <strong>Report</strong> on an AI brief or the Morning Digest, we save the report with a copy of the AI text
-  you flagged, the reason you chose, your SubQueue account ID and the time, so we can review it and improve SubQueue. A reported
-  brief is removed from your feed. Reports are kept for up to 12 months and are then deleted.</p>
+  <h2>Read-aloud, Android Auto and the home screen widget</h2>
+  <p>The Morning Digest and articles are read aloud by your device's own text-to-speech voice, on your device. When you
+  use SubQueue in Android Auto or the home screen widget, the episode details and your queue are passed to your phone's
+  media system so the car or widget can show them; nothing extra is sent to SubQueue. SubQueue does not use AI services.</p>
+
+  <h2>Sharing lists and clips</h2>
+  <p>When you share a list, a clip or a bookmark, SubQueue opens your phone's share sheet with the text and links you
+  chose. Nothing is published by SubQueue; what you share goes only where you send it. Clip images and videos you export
+  are made on your device.</p>
+
+  <h2>Server logs</h2>
+  <p>Like most web services, the server's hosting provider may keep short-lived technical logs (such as IP addresses and
+  request times) for security and reliability.</p>
 
   <h2>Subscriptions</h2>
   <p>SubQueue Pro is an optional subscription. On the web it is sold through RevenueCat Web Billing (payments processed
@@ -111,12 +113,12 @@
 
   <h2>Sharing and selling</h2>
   <p>SubQueue does not sell your data or share it with advertisers or data brokers. Data is shared only with the services
-  described above (Google Firebase and Gemini, Podcast Index, Apple podcast search, RevenueCat, and Readwise or Notion if
+  described above (Google Firebase, Podcast Index, Apple podcast search, RevenueCat, and Readwise or Notion if
   you connect them), and only to make the feature you used work.</p>
 
   <h2>Deleting your data</h2>
   <p>You can remove any source, queue item or clip at any time. To delete everything, use <strong>Delete Account &amp; Revoke All Tokens</strong> in
-  Sources &amp; Settings: this permanently deletes your sources, feed, queue, clips, settings, listening stats, push
+  Sources &amp; Settings: this permanently deletes your sources, feed, queue, clips, bookmarks, settings, listening stats and recap, your purchase record at RevenueCat, push
   tokens, all stored connection tokens and your sign-in account.
   You can also email us to ask for your account to be deleted, and we will do it within 30 days (step-by-step
   instructions: <a href="https://blueprintdynamics.github.io/App-Policies/subqueue-delete-data.html">Delete your SubQueue
