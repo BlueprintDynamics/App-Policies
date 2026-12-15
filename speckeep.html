@@ -10,7 +10,7 @@
 <main>
   <a class="back" href="index.html">← All apps</a>
   <h1>SpecKeep Privacy Policy</h1>
-  <p class="date">Last updated: November 30, 2026 · <a href="speckeep-terms.html">Terms of Use</a></p>
+  <p class="date">Last updated: December 15, 2026 · <a href="speckeep-terms.html">Terms of Use</a></p>
 
   <div class="summary">
     <p><strong>Your home records belong to you.</strong> SpecKeep stores your equipment, manuals and service history in
@@ -26,7 +26,8 @@
 
   <h2>Data stored in your account</h2>
   <p>So you can use SpecKeep on more than one device and share it with your household, what you add is stored in our
-  database (Google Cloud Firestore, run by Google for us). This includes:</p>
+  database (Google Cloud Firestore, run by Google for us). PDF manuals you attach are kept in Google Cloud Storage for
+Firebase. This includes:</p>
   <ul>
     <li>your equipment and vehicles: names, locations, makes and model numbers, serial numbers or VINs, purchase dates
       and prices, warranty details and any photo thumbnail you add;</li>
@@ -35,8 +36,11 @@
       files you attach (up to 20 MB each);</li>
     <li>your household and property names and addresses you enter, members, invitations (including the email address you
       invite) and your plan;</li>
-    <li>a count of AI scans used by your household, so the free plan's limit can be applied.</li>
+    <li>video or how-to links you save with a manual, and links to manuals in other languages;</li>
+    <li>a count of AI scans used by your household, so plan limits and a daily fair-use limit can be applied.</li>
   </ul>
+  <p>To work offline, the app also keeps a copy of your household's records and recently opened PDF manuals on your
+  phone. Your reminder settings (alert time and how many days' notice) are stored only on your phone.</p>
   <p>Only you and the members of your household can see your household's data. When you invite someone, they can see
   and edit the household's records, and household owners can see members' names and email addresses.</p>
 
@@ -83,8 +87,18 @@
 
   <h2>Camera and photos</h2>
   <p>SpecKeep uses your camera only when you choose to scan something, such as a sticker, VIN plate, receipt, manual page
-  or QR code, and uses only the photos you pick. It does not access your microphone, contacts or location, and it does not
-  send notifications.</p>
+  or QR code, and uses only the photos you pick. QR codes are read on your phone with Google's barcode scanner (Google
+  Play services). SpecKeep does not access your microphone, contacts or location.</p>
+
+  <h2>Notifications</h2>
+  <p>If you allow notifications, SpecKeep reminds you when maintenance is coming up, due or overdue, and before a warranty
+  expires. These reminders are scheduled on your phone from your own reminders and warranty dates; no notification
+  content is sent through our server. You can turn reminders off in the app or in your phone's settings at any time.</p>
+
+  <h2>Videos and web pages</h2>
+  <p>If a manual has a how-to video or web link, SpecKeep can play it inside the app from the site that hosts it (for
+  example YouTube, using its privacy-enhanced mode, or Vimeo). That site receives the request like any visit and applies
+  its own privacy policy.</p>
 
   <h2>Exports</h2>
   <p>QR sticker sheets, QR labels, saved PDFs and the home sale packet are created on your device and saved or shared
@@ -104,7 +118,7 @@
   <h2>Deleting your data</h2>
   <p>You can delete any item, manual or log in the app. To delete everything, open <strong>Household › Delete
   Account</strong>: this permanently deletes your profile, every household you own and all their records, manuals, photos
-  and PDFs, your guest pages and invitations, removes you from households shared with you, and deletes your sign-in
+  and PDFs (including the stored PDF files), your guest pages and invitations, removes you from households shared with you, and deletes your sign-in
   account. You can also email us to delete your account and data, and we will do so within 30 days. See
   <a href="https://blueprintdynamics.github.io/App-Policies/speckeep-delete-data.html">Delete your SpecKeep account and
   data</a> for step-by-step instructions. Anonymous shared-library entries aren't linked to you and remain. Google Play
